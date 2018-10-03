@@ -2,6 +2,6 @@ Arc'ocktail est une application web proposant quels sont les cocktails faisable 
 
 ## Documentation
 
-* [Cahier des charges](Cahier des charges)
-* [Spécification détaillées](URL_to_wiki)
-* [Planning](URL_to_wiki)
+* [Cahier des charges](https://github.com/HE-Arc/Arc-ocktail/wiki/Cahier-des-charges)
+* [Spécification détaillées](https://github.com/HE-Arc/Arc-ocktail/wiki/Spécifications-détaillées)
+* [Planning](https://github.com/HE-Arc/Arc-ocktail/wiki/Planning)
