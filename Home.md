@@ -2,6 +2,6 @@ Arc'ocktail est une application web proposant quels sont les cocktails faisable 
 
 ## Documentation
 
-* [Cahier des charges](URL_to_wiki)
+* [Cahier des charges](Cahier des charges)
 * [Spécification détaillées](URL_to_wiki)
 * [Planning](URL_to_wiki)
