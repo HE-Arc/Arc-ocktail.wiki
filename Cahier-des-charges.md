@@ -16,6 +16,9 @@ Le site www.cocktails-faciles.fr possède des fonctionnalités similaires à ce 
 
 ![](https://i.imgur.com/HLDKQbR.png)
 
+## Remplissage de la base de donnée
+Puisque le site devra posséder un assez grand nombre de cocktails, il est judicieux d'implémenter une simple interface de création de cocktails / ingrédients pour l'administrateur.
+
 ## Liste d'ingrédients
 
 L'utilisateur à accès à une base d'ingrédients tels que des alcools ou des jus de fruits divers. Il pourra sélectionner les ingrédients qu'il à a sa disposition afin de concevoir ses cocktails. 
