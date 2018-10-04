@@ -3,7 +3,7 @@
 Ce document met en valeur les fonctionnalités qui vont être implémentées dans le cadre du projet. Dans l'ordre des fonctionnalités les plus importantes jusqu'à celles qui sont des améliorations ou ajouts.
 
 ## Fonctionnalités minimales
-
+* Interface de création de cocktail
 * Affichage des ingrédients existants
 * Sélection de d'un sous-ensemble d'ingrédients pour la recherche
 * Bouton de recherche permettant de lancer l'algorithme de recherche d'affinités.
@@ -28,3 +28,4 @@ Ce document met en valeur les fonctionnalités qui vont être implémentées dan
 * Proposition de substitution d'ingrédients pour satisfaire 100% de la recette
 * Option de tri dans le tableau des ingrédients et des cocktails (nom, nombre d'ingérdients, pourcentage d'alcool, pourcentage de compatibilité)
 * Design du site web
+* Review de cocktail par les utilisateurs
