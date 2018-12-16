@@ -1,6 +1,8 @@
 # Respect du cahier des charges et des spécifications
 
-Nous avons remplis la majorité des tâches de notre cahier des charges. Les fonctionnalités manquantes font partie des fonctionnalités supplémentaires du projet. Nous avions par exemple prévu d'afficher des revues sur les recettes des cocktails, afficher le cocktail du mois, etc... 
+Nous avons remplis la majorité des tâches de notre cahier des charges. Les fonctionnalités manquantes font partie des fonctionnalités supplémentaires du projet. Nous avions par exemple prévu d'afficher des revues sur les recettes des cocktails, afficher le cocktail du mois et bien d'autres.
+
+Nous sommes satisfaits du résultat, dans la mesure ou le site est *responsive* et qu'il permet de faire ce pour quoi il a été crée. Nous sommes tout de même conscients du travail supplémentaire qui serait à fournir pour le terminer correctement. Voici d'ailleurs une liste exhaustive des améliorations que nous pourrions apporter.
 
 # Améliorations
 ## Modification du DOM
