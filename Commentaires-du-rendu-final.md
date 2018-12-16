@@ -13,7 +13,7 @@ N'importe qui peut ajouter des ingrédients ou des recettes sans devoir se conne
 
 ## Eloquent
 
-Monsieur Visinand nous a fréquement suggéré d'utiliser Eloquent plutôt que DB pour nos requêtes vers la DB. Nous sommes conscients que cela serait une meilleure solution.
+Monsieur Visinand nous a fréquemment suggéré d'utiliser Eloquent plutôt que DB pour nos requêtes vers la DB. Nous sommes conscients que cela serait une meilleure solution.
 
 ## Simplification du code
 
