@@ -25,4 +25,4 @@ Nous avons du code redondant qui pourrait être simplifié.
 
 ## Injections et échappement
 
-Nous n'avons pas fait assez de tests pour certifier que de l'injection dans notre Web App est impossible.
+Nous n'avons pas fait assez de tests pour certifier que de l'injection dans notre Web App n'est pas possible.
