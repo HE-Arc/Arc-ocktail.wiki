@@ -17,7 +17,7 @@ La page qui affiche les détails d'un cocktail n'a pas de boutons ou lien qui pe
 
 ## Eloquent
 
-Monsieur Visinand nous a fréquemment suggéré d'utiliser Eloquent plutôt que DB pour nos requêtes vers la DB. Nous sommes conscients que cela serait une meilleure solution.
+Monsieur Visinand nous a suggéré d'utiliser Eloquent plutôt que DB pour nos requêtes vers la base de donnée. Nous sommes conscients que cela serait une meilleure solution, cependant le passage a Eloquent nécessite de modifier toutes les requêtes ainsi que de faire des liaisons entre les models ce qui risquait de prendre passablement de temps.
 
 ## Simplification du code
 
@@ -25,4 +25,4 @@ Nous avons du code redondant qui pourrait être simplifié.
 
 ## Injections et échappement
 
-Nous n'avons pas fait assez de tests pour certifier que de l'injection dans notre Web App n'est pas possible.
+Nous avons essayé de mettre en oeuvre les pratiques d'empêchement d'injection tels que de l'échappement en Javascript pour éviter le XSS selon les conseils de M. Blanc, cependant il se peut que des éléments d'injections possibles n'aient pas été détecté dans notre Web App.
