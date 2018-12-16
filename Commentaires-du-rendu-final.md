@@ -19,6 +19,6 @@ Monsieur Visinand nous a fréquement suggéré d'utiliser Eloquent plutôt que D
 
 Nous avons du code redondant qui pourrait être simplifié.
 
-## Injections
+## Injections et échappement
 
 Nous n'avons pas fait assez de tests pour certifier que de l'injection dans notre Web App est impossible.
